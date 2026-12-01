@@ -1,0 +1,2 @@
+[     337ms] [WARNING] JQMIGRATE: jQuery.fn.hover() is deprecated @ https://daddyop97-trials821.orangehrmlive.com/client/build/js/lib-1c9d81c26a.js:41
+[    7487ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://daddyop97-trials821.orangehrmlive.com/client/build/fonts/roboto/Roboto-Medium.woff2 @ https://daddyop97-trials821.orangehrmlive.com/client/build/js/lib-1c9d81c26a.js:8

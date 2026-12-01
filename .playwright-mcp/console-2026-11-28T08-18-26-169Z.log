@@ -1,0 +1,691 @@
+[      63ms] [WARNING] [Vue warn]: provide() can only be used inside setup(). @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[      63ms] [WARNING] [Vue warn]: provide() can only be used inside setup(). @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5649ms] [WARNING] [Vue warn]: Invalid prop: custom validator check failed for prop "iconSize". 
+  at <OxdButton key=0 size="long" flow="right"  ... > 
+  at <OxdStatusTabPanel loading=false collapsed=false filters= [Object, Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5660ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "iconStyle". Expected Object, got String with value "height: 20px; display: flex; align-items: center; color: #68a61d". 
+  at <OxdButton class="dropdown-btn button-double-line w-100" label="All Vacancies" iconName="eye"  ... > 
+  at <OxdSelectInput key=1 flow="right" moreIconName=null  ... > 
+  at <QuickFilter modelValue=null onUpdate:modelValue=fn loading=false  ... > 
+  at <OxdStatusTabPanel loading=false collapsed=false filters= [Object, Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5663ms] [WARNING] [Vue warn]: Property "dropdownTriggerButtonStyles" was accessed during render but is not defined on instance. 
+  at <OxdButton class="dropdown-btn button-double-line w-100" label="All Vacancies" iconName="eye"  ... > 
+  at <OxdSelectInput key=1 flow="right" moreIconName=null  ... > 
+  at <QuickFilter modelValue=null onUpdate:modelValue=fn loading=false  ... > 
+  at <OxdStatusTabPanel loading=false collapsed=false filters= [Object, Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5678ms] [WARNING] [Vue warn]: Data property "options" is already defined in Props. 
+  at <OxdAutocompleteInput ref="autocompleteInput" clear=false placeholder="Search"  ... > 
+  at <OxdQuickSearchInput key=1 clear=false placeholder="Search"  ... > 
+  at <QuickSearch api="recruitment/candidates" params= {page: Object, exclude: Meta, includeActive: true, includeArchive: true, orderBy: bestMatchName} searchTextFilterKey="candidateName"  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5880ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "value". Expected String with value "20", got Number with value 20. 
+  at <OxdSelectText class="pagination-dropdown" hide-dropdown-default-label=true value=20  ... > 
+  at <OxdSelectInput class="pagination-dropdown" options= [Object, Object, Object, Object] onUpdate:modelValue=fn<bound selectPerPage>  ... > 
+  at <OxdPagination current=1 onUpdate:current=fn length=3  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5909ms] [WARNING] [Vue warn]: Duplicate keys found during update: {"_skeleton":true,"_id":"EV4-8a4rI0cqmqGBCXbUA","profilePic":null,"candidate":null,"email":null,"contactNumber":null,"dateOfApplication":null,"undefined":null} Make sure keys are unique. 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5910ms] [WARNING] [Vue warn]: Duplicate keys found during update: {"_skeleton":true,"_id":"EV4-8a4rI0cqmqGBCXbUA","profilePic":null,"candidate":null,"email":null,"contactNumber":null,"dateOfApplication":null,"undefined":null} Make sure keys are unique. 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5931ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/71?updatedAt=20260609031221". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/71?updatedAt=20260609031221" item="/api/recruitment/candidateProfilePicture/71?updatedAt=20260609031221" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=19 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5946ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/81?updatedAt=20260609031311". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/81?updatedAt=20260609031311" item="/api/recruitment/candidateProfilePicture/81?updatedAt=20260609031311" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=18 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5957ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/70?updatedAt=20260609031215". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/70?updatedAt=20260609031215" item="/api/recruitment/candidateProfilePicture/70?updatedAt=20260609031215" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=17 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5966ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/60?updatedAt=20260609031128". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/60?updatedAt=20260609031128" item="/api/recruitment/candidateProfilePicture/60?updatedAt=20260609031128" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=16 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    5993ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/59?updatedAt=20260609031124". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/59?updatedAt=20260609031124" item="/api/recruitment/candidateProfilePicture/59?updatedAt=20260609031124" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=15 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6009ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/58?updatedAt=20260609031121". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/58?updatedAt=20260609031121" item="/api/recruitment/candidateProfilePicture/58?updatedAt=20260609031121" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=14 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6019ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/57?updatedAt=20260609031117". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/57?updatedAt=20260609031117" item="/api/recruitment/candidateProfilePicture/57?updatedAt=20260609031117" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=13 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6040ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/56?updatedAt=20260609031113". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/56?updatedAt=20260609031113" item="/api/recruitment/candidateProfilePicture/56?updatedAt=20260609031113" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=12 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6050ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/64?updatedAt=20260609031147". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/64?updatedAt=20260609031147" item="/api/recruitment/candidateProfilePicture/64?updatedAt=20260609031147" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=11 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6066ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/63?updatedAt=20260609031141". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/63?updatedAt=20260609031141" item="/api/recruitment/candidateProfilePicture/63?updatedAt=20260609031141" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=10 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6077ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/61?updatedAt=20260609031132". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/61?updatedAt=20260609031132" item="/api/recruitment/candidateProfilePicture/61?updatedAt=20260609031132" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=9 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6085ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/62?updatedAt=20260609031137". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/62?updatedAt=20260609031137" item="/api/recruitment/candidateProfilePicture/62?updatedAt=20260609031137" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=8 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6097ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/83?updatedAt=20260727072710". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/83?updatedAt=20260727072710" item="/api/recruitment/candidateProfilePicture/83?updatedAt=20260727072710" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=7 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6108ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/86?updatedAt=20260727073307". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/86?updatedAt=20260727073307" item="/api/recruitment/candidateProfilePicture/86?updatedAt=20260727073307" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=6 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6116ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/87?updatedAt=20260727073405". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/87?updatedAt=20260727073405" item="/api/recruitment/candidateProfilePicture/87?updatedAt=20260727073405" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=5 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6128ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/85?updatedAt=20260727072903". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/85?updatedAt=20260727072903" item="/api/recruitment/candidateProfilePicture/85?updatedAt=20260727072903" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=4 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6140ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/84?updatedAt=20260727072807". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/84?updatedAt=20260727072807" item="/api/recruitment/candidateProfilePicture/84?updatedAt=20260727072807" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=3 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6149ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/88?updatedAt=20260811112148". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/88?updatedAt=20260811112148" item="/api/recruitment/candidateProfilePicture/88?updatedAt=20260811112148" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=2 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6162ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/90?updatedAt=20260811115426". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/90?updatedAt=20260811115426" item="/api/recruitment/candidateProfilePicture/90?updatedAt=20260811115426" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=1 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6174ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/91?updatedAt=20260811122616". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/91?updatedAt=20260811122616" item="/api/recruitment/candidateProfilePicture/91?updatedAt=20260811122616" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=0 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6200ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "value". Expected String with value "20", got Number with value 20. 
+  at <OxdSelectText class="pagination-dropdown" hide-dropdown-default-label=true value=20  ... > 
+  at <OxdSelectInput class="pagination-dropdown" options= [Object, Object, Object, Object] onUpdate:modelValue=fn<bound selectPerPage>  ... > 
+  at <OxdPagination current=1 onUpdate:current=fn length=3  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6209ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/91?updatedAt=20260811122616". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/91?updatedAt=20260811122616" item="/api/recruitment/candidateProfilePicture/91?updatedAt=20260811122616" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=0 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6214ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/90?updatedAt=20260811115426". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/90?updatedAt=20260811115426" item="/api/recruitment/candidateProfilePicture/90?updatedAt=20260811115426" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=1 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6219ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/88?updatedAt=20260811112148". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/88?updatedAt=20260811112148" item="/api/recruitment/candidateProfilePicture/88?updatedAt=20260811112148" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=2 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6227ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/84?updatedAt=20260727072807". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/84?updatedAt=20260727072807" item="/api/recruitment/candidateProfilePicture/84?updatedAt=20260727072807" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=3 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6233ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/85?updatedAt=20260727072903". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/85?updatedAt=20260727072903" item="/api/recruitment/candidateProfilePicture/85?updatedAt=20260727072903" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=4 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6243ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/87?updatedAt=20260727073405". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/87?updatedAt=20260727073405" item="/api/recruitment/candidateProfilePicture/87?updatedAt=20260727073405" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=5 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6247ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/86?updatedAt=20260727073307". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/86?updatedAt=20260727073307" item="/api/recruitment/candidateProfilePicture/86?updatedAt=20260727073307" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=6 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6252ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/83?updatedAt=20260727072710". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/83?updatedAt=20260727072710" item="/api/recruitment/candidateProfilePicture/83?updatedAt=20260727072710" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=7 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6262ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/62?updatedAt=20260609031137". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/62?updatedAt=20260609031137" item="/api/recruitment/candidateProfilePicture/62?updatedAt=20260609031137" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=8 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6266ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/61?updatedAt=20260609031132". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/61?updatedAt=20260609031132" item="/api/recruitment/candidateProfilePicture/61?updatedAt=20260609031132" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=9 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6274ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/63?updatedAt=20260609031141". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/63?updatedAt=20260609031141" item="/api/recruitment/candidateProfilePicture/63?updatedAt=20260609031141" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=10 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6278ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/64?updatedAt=20260609031147". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/64?updatedAt=20260609031147" item="/api/recruitment/candidateProfilePicture/64?updatedAt=20260609031147" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=11 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6282ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/56?updatedAt=20260609031113". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/56?updatedAt=20260609031113" item="/api/recruitment/candidateProfilePicture/56?updatedAt=20260609031113" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=12 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6289ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/57?updatedAt=20260609031117". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/57?updatedAt=20260609031117" item="/api/recruitment/candidateProfilePicture/57?updatedAt=20260609031117" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=13 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6295ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/58?updatedAt=20260609031121". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/58?updatedAt=20260609031121" item="/api/recruitment/candidateProfilePicture/58?updatedAt=20260609031121" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=14 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6302ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/59?updatedAt=20260609031124". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/59?updatedAt=20260609031124" item="/api/recruitment/candidateProfilePicture/59?updatedAt=20260609031124" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=15 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6311ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/60?updatedAt=20260609031128". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/60?updatedAt=20260609031128" item="/api/recruitment/candidateProfilePicture/60?updatedAt=20260609031128" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=16 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6316ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/70?updatedAt=20260609031215". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/70?updatedAt=20260609031215" item="/api/recruitment/candidateProfilePicture/70?updatedAt=20260609031215" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=17 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6324ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/81?updatedAt=20260609031311". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/81?updatedAt=20260609031311" item="/api/recruitment/candidateProfilePicture/81?updatedAt=20260609031311" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=18 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    6329ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "item". Expected Object, got String with value "/api/recruitment/candidateProfilePicture/71?updatedAt=20260609031221". 
+  at <OxdTableCellProfilePic key="/api/recruitment/candidateProfilePicture/71?updatedAt=20260609031221" item="/api/recruitment/candidateProfilePicture/71?updatedAt=20260609031221" header= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic}  ... > 
+  at <OxdCardTd key= {name: profilePic, style: Object, iconName: oxd-profile-pic, iconStyle: color: #929baa; justify-content: center;, cellType: oxd-table-cell-profile-pic} style= {width: 66px, justify-content: center} class="oxd-padding-cell" > 
+  at <OxdTableCellContainer class="oxd-padding-cell" index=19 headers= [Object, Object, Object, Object, Object, Object, Object]  ... > 
+  at <OxdCardTr clickable=false > 
+  at <OxdCardTbody key=2 > 
+  at <OxdCardTableContainer class="" > 
+  at <OxdListTable class="" items= [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] flashing=true  ... > 
+  at <OxdSheet type="white" gutters=false class="oxd-list-card candidate-list" > 
+  at <OxdList class="candidate-list" loading=false > 
+  at <AclGuard can= [read] group= [recruitment_candidates] module="recruitment"  ... > 
+  at <CandidateList> 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <App> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6

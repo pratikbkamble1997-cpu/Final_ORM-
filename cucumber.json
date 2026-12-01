@@ -1,0 +1,37 @@
+{
+  "default": {
+
+    "paths":
+     [
+      "src/features/**/*.feature"
+    ],
+
+    "require": 
+    [
+      "src/stepDefinations/**/*.ts",
+      "src/hooks/**/*.ts"
+    ],
+
+    "requireModule": 
+    [
+      "tsx"
+    ],
+
+    "format": 
+    [
+      "progress",
+      "allure-cucumberjs/reporter"
+      
+      
+    ],
+  
+    "formatOptions":
+    {
+      "resultsDir":"allure-results"
+
+
+    }
+     
+
+  }
+}

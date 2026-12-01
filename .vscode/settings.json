@@ -1,0 +1,12 @@
+{
+  "cucumber.features": 
+  [
+    "src/features/*.feature"
+  ],
+
+  "cucumber.glue": 
+  [
+    "src/stepDefinations/*.ts",
+    "src/hooks/*.ts"
+  ]
+}

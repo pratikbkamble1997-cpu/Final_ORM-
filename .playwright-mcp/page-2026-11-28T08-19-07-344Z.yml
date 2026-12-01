@@ -1,0 +1,17 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e4]:
+    - text: oxd_prev
+    - generic [ref=f2e4206]:
+      - generic [ref=f2e4208]:
+        - generic [ref=f2e4209]:
+          - button [ref=f2e4212] [cursor=pointer]
+          - generic [ref=f2e4218]:
+            - textbox "Search on buzz" [ref=f2e4222]
+            - button [ref=f2e4223] [cursor=pointer]
+        - generic [ref=f2e4227]:
+          - button [ref=f2e4228] [cursor=pointer]
+          - button [ref=f2e4234] [cursor=pointer]
+      - generic [ref=f2e4242]:
+        - button "Most Liked Posts" [ref=f2e4243] [cursor=pointer]
+        - button "Most Commented Posts" [ref=f2e4248] [cursor=pointer]
+  - button "Open Citra" [ref=f2e1824] [cursor=pointer]

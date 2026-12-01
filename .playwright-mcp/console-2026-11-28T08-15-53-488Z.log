@@ -1,0 +1,4 @@
+[    4225ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://daddyop97-trials821.orangehrmlive.com/:0
+[    5001ms] [LOG] JQMIGRATE: Migrate is installed, version 1.4.1 @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/node_modules/jquerymigrate141/dist/jquery-migrate.min.js:1
+[    5072ms] [LOG] JQMIGRATE: Migrate plugin loaded multiple times @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/node_modules/jquerymigrate332/dist/jquery-migrate.min.js:1
+[    5072ms] [LOG] JQMIGRATE: Migrate is installed, version 3.3.2 @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/node_modules/jquerymigrate332/dist/jquery-migrate.min.js:1

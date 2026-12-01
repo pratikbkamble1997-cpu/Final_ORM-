@@ -1,0 +1,172 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - link "oxd_prev" [ref=f2e9] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - generic [ref=f2e10]:
+        - generic [ref=f2e11]: ohrm_settings
+        - link "Aaron Hamilton" [ref=f2e16] [cursor=pointer]:
+          - /url: /client/#/pim/my_info
+        - generic [ref=f2e17]: Regional Human Resources Manager
+      - generic [ref=f2e18]:
+        - generic [ref=f2e19] [cursor=pointer]: search
+        - combobox [ref=f2e21]:
+          - textbox "Search" [ref=f2e22]
+      - list [ref=f2e27]:
+        - listitem [ref=f2e28]:
+          - link "HR Administration" [ref=f2e29] [cursor=pointer]:
+            - /url: "#/admin/systemUsers"
+        - listitem [ref=f2e33]:
+          - link "Employee Management" [ref=f2e34] [cursor=pointer]:
+            - /url: "#/pim/employees"
+        - listitem [ref=f2e49]:
+          - link "Reports and Analytics" [ref=f2e50] [cursor=pointer]:
+            - /url: "#/reports_and_analytics/catalogue"
+        - listitem [ref=f2e54]:
+          - link "Leave" [ref=f2e55] [cursor=pointer]:
+            - /url: "#/leave/view_leave_list"
+        - listitem [ref=f2e59]:
+          - link "Time Tracking" [ref=f2e60] [cursor=pointer]:
+            - /url: "#/time/employee_timesheets"
+        - listitem [ref=f2e67]:
+          - link "Attendance" [ref=f2e68] [cursor=pointer]:
+            - /url: "#/report/oxd/persisted/Attendance_Pay_Hours_Report/null/%257B%25220%2522%253A%257B%2522name%2522%253A%2522Attendance%2522%257D%257D//null/0"
+        - listitem [ref=f2e74]:
+          - link "Roster" [ref=f2e75] [cursor=pointer]:
+            - /url: "#/roster/schedule/shift-group-based/weekly"
+        - listitem [ref=f2e81]:
+          - link "Recruitment (ATS)" [ref=f2e82] [cursor=pointer]:
+            - /url: "#/recruitment/candidates/"
+        - listitem [ref=f2e89]:
+          - link "Onboarding" [ref=f2e90] [cursor=pointer]:
+            - /url: "#/preboarding/preboardingEmployees"
+        - listitem [ref=f2e117]:
+          - link "Training" [ref=f2e118] [cursor=pointer]:
+            - /url: /client/#/noncore/training/viewCourseList
+        - listitem [ref=f2e125]:
+          - link "Goals" [ref=f2e126] [cursor=pointer]:
+            - /url: "#/performance/goals/approved"
+        - listitem [ref=f2e132]:
+          - link "Performance" [ref=f2e133] [cursor=pointer]:
+            - /url: "#/performance/appraisals_list"
+        - listitem [ref=f2e142]:
+          - link "Performance Pulse" [ref=f2e143] [cursor=pointer]:
+            - /url: "#/performance-pulse/performance-reviews"
+        - listitem [ref=f2e152]:
+          - link "Career Development" [ref=f2e153] [cursor=pointer]:
+            - /url: "#/succession_and_development/idp_list"
+        - listitem [ref=f2e162]:
+          - link "request desk Request Desk" [ref=f2e163] [cursor=pointer]:
+            - /url: "#/help_desk/submit_request"
+            - img "request desk" [ref=f2e164]
+            - generic [ref=f2e166]: Request Desk
+        - listitem [ref=f2e167]:
+          - link "Integrations" [ref=f2e168] [cursor=pointer]:
+            - /url: "#/admin/integration"
+        - listitem [ref=f2e176]:
+          - link "Surveys" [ref=f2e177] [cursor=pointer]:
+            - /url: "#/app/1/3/list"
+        - listitem [ref=f2e185]:
+          - link "Employee Voice" [ref=f2e186] [cursor=pointer]:
+            - /url: "#/app/2/11/myList"
+        - listitem [ref=f2e194]:
+          - link "Discipline" [ref=f2e195] [cursor=pointer]:
+            - /url: "#/app/3/28/myList"
+      - generic [ref=f2e202] [cursor=pointer]:
+        - generic [ref=f2e203]: keyboard_arrow_down
+        - generic [ref=f2e204]: More
+      - generic [ref=f2e205]:
+        - separator [ref=f2e206]
+        - list [ref=f2e207]:
+          - listitem [ref=f2e208]:
+            - link "App Builder" [ref=f2e209] [cursor=pointer]:
+              - /url: "#/viewApps"
+    - generic [ref=f2e215]:
+      - banner [ref=f2e217]:
+        - navigation [ref=f2e218]:
+          - generic [ref=f2e220]:
+            - list [ref=f2e221]:
+              - listitem
+              - listitem [ref=f2e222]:
+                - generic [ref=f2e223]: Employee Management
+            - list [ref=f2e224]:
+              - listitem [ref=f2e225]:
+                - link "oxd_logout_round Log Out" [ref=f2e324] [cursor=pointer]:
+                  - /url: /auth/logout
+                  - generic [ref=f2e227]: oxd_logout_round
+                  - generic [ref=f2e325]: Log Out
+                - link "arrow_drop_down" [ref=f2e229] [cursor=pointer]:
+                  - /url: javascript:void(0)
+              - listitem
+          - generic [ref=f2e232]:
+            - generic [ref=f2e233]:
+              - link "oxd_home_menu" [ref=f2e236] [cursor=pointer]:
+                - /url: "#/dashboard"
+              - generic [ref=f2e237]:
+                - link "Employee List" [ref=f2e326] [cursor=pointer]:
+                  - /url: "#/pim/employees"
+                - link "My Info" [ref=f2e327] [cursor=pointer]:
+                  - /url: "#/pim/my_info"
+                - link "Directory" [ref=f2e328] [cursor=pointer]:
+                  - /url: "#/corporate_directory/directory"
+                - link "Buzz" [ref=f2e329] [cursor=pointer]:
+                  - /url: /client/#/buzz/home
+                - generic [ref=f2e250] [cursor=pointer]: Announcements oxd_menu_down
+                - generic [ref=f2e253] [cursor=pointer]: Organization Chart oxd_menu_down
+                - generic [ref=f2e256] [cursor=pointer]: Competencies oxd_menu_down
+                - generic [ref=f2e259] [cursor=pointer]: Qualifications oxd_menu_down
+                - generic [ref=f2e262] [cursor=pointer]: Manage Data oxd_menu_down
+                - generic [ref=f2e265] [cursor=pointer]: Configurations oxd_menu_down
+                - link "Nationalities" [ref=f2e330] [cursor=pointer]:
+                  - /url: "#/admin/nationalities"
+                - generic [ref=f2e271] [cursor=pointer]: Assets oxd_menu_down
+                - link "iCalendar Feeds" [ref=f2e331] [cursor=pointer]:
+                  - /url: "#/pim/icalendar_feed"
+                - link "Dashboard" [ref=f2e332] [cursor=pointer]:
+                  - /url: "#/dashboard"
+                - generic [ref=f2e280] [cursor=pointer]: Discipline oxd_menu_down
+                - generic [ref=f2e283] [cursor=pointer]: Purge Records oxd_menu_down
+              - generic [ref=f2e333]: More more_vert
+            - generic [ref=f2e286]:
+              - list [ref=f2e724]:
+                - listitem [ref=f2e725]:
+                  - textbox "Employee Name" [ref=f2e728]
+                - listitem [ref=f2e730]:
+                  - link "ohrm_search" [ref=f2e731] [cursor=pointer]:
+                    - /url: ""
+                - listitem [ref=f2e733]:
+                  - link "oxd_filter" [ref=f2e734] [cursor=pointer]:
+                    - /url: ""
+              - list [ref=f2e287]:
+                - listitem [ref=f2e288]:
+                  - generic [ref=f2e289]: ohrm_help
+                - listitem [ref=f2e292]:
+                  - generic [ref=f2e293]: oxd_shortcut
+      - generic [ref=f2e741]:
+        - table [ref=f2e742]:
+          - rowgroup [ref=f2e743]:
+            - row [ref=f2e744]:
+              - columnheader [ref=f2e745]
+              - columnheader "Employee Id" [ref=f2e746] [cursor=pointer]
+              - columnheader "Namearrow_upward" [ref=f2e747] [cursor=pointer]
+              - columnheader "Job Title" [ref=f2e748] [cursor=pointer]
+              - columnheader "Employment Status" [ref=f2e749] [cursor=pointer]
+              - columnheader "Sub Unit" [ref=f2e750] [cursor=pointer]
+              - columnheader "Location" [ref=f2e751] [cursor=pointer]
+              - columnheader "Supervisor" [ref=f2e752] [cursor=pointer]
+          - rowgroup
+        - list [ref=f2e754]:
+          - listitem [ref=f2e755]: Rows per page
+          - listitem [ref=f2e756]:
+            - generic [ref=f2e757]:
+              - generic [ref=f2e758]: ▼
+              - textbox [ref=f2e759] [cursor=pointer]: "50"
+          - listitem [ref=f2e760]: 0 - 0 of 0
+      - generic [ref=f2e322]:
+        - text: OrangeHRM 8.2.1 © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=f2e323] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.
+  - generic: "{{'Add Employee' | translate}}"
+  - generic: "{{'Quick Search' | translate}}"
+  - generic: "{{'Filter' | translate}}"

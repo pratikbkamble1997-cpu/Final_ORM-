@@ -1,0 +1,31 @@
+- generic [ref=f4e3]:
+  - generic [ref=f4e8]:
+    - generic [ref=f4e11]: Login
+    - generic [ref=f4e13]:
+      - textbox "Username" [ref=f4e16]
+      - generic [ref=f4e17]:
+        - textbox "Password" [ref=f4e19]
+        - img "Show Password" [ref=f4e21] [cursor=pointer]
+      - generic [ref=f4e23]:
+        - checkbox "Keep me logged in for 30 days" [ref=f4e24]
+        - text: Keep me logged in for 30 days
+      - button "Login" [ref=f4e26] [cursor=pointer]
+  - generic [ref=f4e30]:
+    - generic [ref=f4e31]:
+      - text: OrangeHRM 8.2.1 © 2005 - 2026
+      - link "OrangeHRM, Inc" [ref=f4e32] [cursor=pointer]:
+        - /url: http://www.orangehrm.com
+      - text: . All rights reserved.
+    - generic [ref=f4e33]:
+      - link:
+        - /url: https://www.linkedin.com/company/orangehrm
+        - img [ref=f4e34] [cursor=pointer]
+      - link:
+        - /url: https://www.facebook.com/OrangeHRM
+        - img [ref=f4e35] [cursor=pointer]
+      - link:
+        - /url: https://twitter.com/orangehrm
+        - img [ref=f4e36] [cursor=pointer]
+      - link:
+        - /url: https://www.youtube.com/user/orangehrm
+        - img [ref=f4e37] [cursor=pointer]

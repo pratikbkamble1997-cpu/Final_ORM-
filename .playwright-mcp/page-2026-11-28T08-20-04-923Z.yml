@@ -1,0 +1,49 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e6]:
+    - generic [ref=f6e7]: Retry Login
+    - group [ref=f6e10]:
+      - generic [ref=f6e11]:
+        - generic [ref=f6e12]:
+          - generic [ref=f6e13]:
+            - text: Username
+            - emphasis [ref=f6e14]: "*"
+          - textbox "Username *" [ref=f6e15]
+        - generic [ref=f6e16]:
+          - generic [ref=f6e17]:
+            - text: Password
+            - emphasis [ref=f6e18]: "*"
+          - textbox "Password *" [ref=f6e19]
+        - generic [ref=f6e22]:
+          - checkbox "Keep me logged in for 30 days" [ref=f6e23]
+          - text: Keep me logged in for 30 days
+        - generic [ref=f6e25]:
+          - emphasis [ref=f6e26]: "*"
+          - text: Required field
+      - generic [ref=f6e27]:
+        - strong [ref=f6e28]: Instructions
+        - list [ref=f6e29]:
+          - listitem [ref=f6e30]: Enter your username and password, and type the word exactly as it appears in the image (if provided) to retry login.
+          - listitem [ref=f6e31]: If you exceed the allowed number of login attempts, logins will be blocked for a certain period of time.
+      - button "Login" [ref=f6e33] [cursor=pointer]
+  - generic [ref=f6e35]:
+    - generic [ref=f6e36]:
+      - text: OrangeHRM 8.2.1 © 2005 - 2026
+      - link "OrangeHRM, Inc" [ref=f6e37] [cursor=pointer]:
+        - /url: http://www.orangehrm.com
+      - text: . All rights reserved.
+    - list:
+      - listitem:
+        - link:
+          - /url: http://www.linkedin.com/groups?home=&gid=891077
+      - listitem:
+        - link:
+          - /url: http://www.facebook.com/OrangeHRM
+      - listitem:
+        - link:
+          - /url: http://twitter.com/orangehrm
+      - listitem:
+        - link:
+          - /url: http://www.youtube.com/orangehrm
+  - generic [ref=f6e39]:
+    - button "×" [ref=f6e40] [cursor=pointer]
+    - generic [ref=f6e41]: Invalid Credentials

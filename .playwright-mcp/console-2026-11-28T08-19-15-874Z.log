@@ -1,0 +1,19 @@
+[    1782ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://daddyop97-trials821.orangehrmlive.com/api/buzz/shares?include=Employee&postIds%5B%5D=9&type=1:0
+[    1798ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://daddyop97-trials821.orangehrmlive.com/api/buzz/share/likes?filter%5BshareIds%5D%5B%5D=8&include=Employee&includeTerminated=true:0
+[    1831ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://daddyop97-trials821.orangehrmlive.com/api/buzz/shares?include=Employee&postIds%5B%5D=8&type=1:0
+[    2177ms] [LOG] JQMIGRATE: Migrate is installed, version 1.4.1 @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/node_modules/jquerymigrate141/dist/jquery-migrate.min.js:1
+[    2180ms] [LOG] JQMIGRATE: Migrate plugin loaded multiple times @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/node_modules/jquerymigrate332/dist/jquery-migrate.min.js:1
+[    2180ms] [LOG] JQMIGRATE: Migrate is installed, version 3.3.2 @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/node_modules/jquerymigrate332/dist/jquery-migrate.min.js:1
+[   48775ms] [LOG] JQMIGRATE: Migrate is installed with logging active, version 1.4.1 @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:667
+[   48782ms] [LOG] JQMIGRATE: Migrate plugin loaded multiple times @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:727
+[   48782ms] [LOG] JQMIGRATE: Migrate is installed with logging active, version 3.3.2 @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:728
+[   48785ms] [WARNING] JQMIGRATE: jQuery.expr[':'] is deprecated; use jQuery.expr.pseudos @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:729
+[   48788ms] [WARNING] JQMIGRATE: jQuery.trim is deprecated; use String.prototype.trim @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:729
+[   48798ms] [WARNING] JQMIGRATE: jQuery.fn.delegate() is deprecated @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:729
+[   48815ms] [WARNING] JQMIGRATE: jQuery.fn.bind() is deprecated @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:729
+[   48824ms] [WARNING] JQMIGRATE: jQuery.fn.mousedown() event shorthand is deprecated @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:729
+[   48838ms] [WARNING] JQMIGRATE: jQuery.fn.click() event shorthand is deprecated @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:729
+[   48892ms] [WARNING] JQMIGRATE: jQuery.fn.live() is deprecated @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:669
+[   48908ms] [WARNING] JQMIGRATE: 'jQuery.easing.swing' should use only one argument @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:729
+[   48908ms] [WARNING] JQMIGRATE: jQuery.fn.hover() is deprecated @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:729
+[   48913ms] [WARNING] JQMIGRATE: jQuery.fn.submit() event shorthand is deprecated @ https://daddyop97-trials821.orangehrmlive.com/webres_6abb965b34d8d0.94221083/js/material_header.min.js:729

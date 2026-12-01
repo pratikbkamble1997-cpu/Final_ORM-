@@ -1,0 +1,162 @@
+[      76ms] [WARNING] [Vue warn]: provide() can only be used inside setup(). @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[      77ms] [WARNING] [Vue warn]: provide() can only be used inside setup(). @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[     160ms] [WARNING] [Vue warn]: Property "componentStyles" was accessed during render but is not defined on instance. 
+  at <ImageProgress count-number=0 count-text="Day(s)" number-of-decimals=2  ... > 
+  at <BaseTransition appear=false persisted=false mode=undefined  ... > 
+  at <Transition name="transition-fade-down" id="leave.assign_leaveType" label=""  ... > 
+  at <LeaveTypeRibbonRadioSelector id="leave.assign_leaveType" key="3ECoaA" label=""  ... > 
+  at <OxdGridItem style= {padding-top: 0, padding-bottom: 0} class=undefined > 
+  at <OxdGrid id=undefined key="vOI2Qb" style= {margin-left: -12px, margin-right: -12px, margin-bottom: 16px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    2281ms] [WARNING] [Vue warn]: setup() return property "$t" should not start with "$" or "_" which are reserved prefixes for Vue internals. 
+  at <OxdLink key=0 link="https://daddyop97-trials821.orangehrmlive.com/client/#/leave/view_my_leave_list/detail/738/my" text="Last leave taken on 2026-02-02" > 
+  at <LastLeaveTaken id="leave.assign_lastLeaveTakenForApply" key="3mo6B3" label=""  ... > 
+  at <OxdGridItem style= {margin-left: auto, margin-bottom: 1rem, max-height: 68px, display: flex, align-items: flex-end} class=undefined > 
+  at <OxdGrid id=undefined key="ydiwhX" style= {margin-left: -10px, margin-right: -10px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    2728ms] [WARNING] [Vue warn]: setup() return property "$t" should not start with "$" or "_" which are reserved prefixes for Vue internals. 
+  at <InformationPanel icon-name="oxd-outline-drip-dry" icon-size="extra-large" text="Select a Leave Type to Proceed" > 
+  at <BaseTransition appear=false persisted=false mode=undefined  ... > 
+  at <Transition name="transition-fade-down" id="leave.assign_leaveType" label=""  ... > 
+  at <LeaveTypeRibbonRadioSelector id="leave.assign_leaveType" key="3ECoaA" label=""  ... > 
+  at <OxdGridItem style= {padding-top: 0, padding-bottom: 0} class=undefined > 
+  at <OxdGrid id=undefined key="vOI2Qb" style= {margin-left: -12px, margin-right: -12px, margin-bottom: 16px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    2733ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "numberOfDecimals". Expected Number with value 2, got String with value "2". 
+  at <TileCard header-text="PTO" number-text="12.00" number-of-decimals="2"  ... > 
+  at <RibbonRadioSelector default-selected-id=undefined enable-default-selection=false items= [Object, Object, Object, Object]  ... > 
+  at <BaseTransition appear=false persisted=false mode=undefined  ... > 
+  at <Transition name="transition-fade-down" id="leave.assign_leaveType" label=""  ... > 
+  at <LeaveTypeRibbonRadioSelector id="leave.assign_leaveType" key="3ECoaA" label=""  ... > 
+  at <OxdGridItem style= {padding-top: 0, padding-bottom: 0} class=undefined > 
+  at <OxdGrid id=undefined key="vOI2Qb" style= {margin-left: -12px, margin-right: -12px, margin-bottom: 16px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    2741ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "numberOfDecimals". Expected Number with value 2, got String with value "2". 
+  at <TileCard header-text="Sick Leave - US" number-text="7.00" number-of-decimals="2"  ... > 
+  at <RibbonRadioSelector default-selected-id=undefined enable-default-selection=false items= [Object, Object, Object, Object]  ... > 
+  at <BaseTransition appear=false persisted=false mode=undefined  ... > 
+  at <Transition name="transition-fade-down" id="leave.assign_leaveType" label=""  ... > 
+  at <LeaveTypeRibbonRadioSelector id="leave.assign_leaveType" key="3ECoaA" label=""  ... > 
+  at <OxdGridItem style= {padding-top: 0, padding-bottom: 0} class=undefined > 
+  at <OxdGrid id=undefined key="vOI2Qb" style= {margin-left: -12px, margin-right: -12px, margin-bottom: 16px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    2743ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "numberOfDecimals". Expected Number with value 2, got String with value "2". 
+  at <TileCard header-text="FMLA - US" number-text="0.00" number-of-decimals="2"  ... > 
+  at <RibbonRadioSelector default-selected-id=undefined enable-default-selection=false items= [Object, Object, Object, Object]  ... > 
+  at <BaseTransition appear=false persisted=false mode=undefined  ... > 
+  at <Transition name="transition-fade-down" id="leave.assign_leaveType" label=""  ... > 
+  at <LeaveTypeRibbonRadioSelector id="leave.assign_leaveType" key="3ECoaA" label=""  ... > 
+  at <OxdGridItem style= {padding-top: 0, padding-bottom: 0} class=undefined > 
+  at <OxdGrid id=undefined key="vOI2Qb" style= {margin-left: -12px, margin-right: -12px, margin-bottom: 16px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    2745ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "numberOfDecimals". Expected Number with value 2, got String with value "2". 
+  at <TileCard header-text="Paternity Leave - US" number-text="0.00" number-of-decimals="2"  ... > 
+  at <RibbonRadioSelector default-selected-id=undefined enable-default-selection=false items= [Object, Object, Object, Object]  ... > 
+  at <BaseTransition appear=false persisted=false mode=undefined  ... > 
+  at <Transition name="transition-fade-down" id="leave.assign_leaveType" label=""  ... > 
+  at <LeaveTypeRibbonRadioSelector id="leave.assign_leaveType" key="3ECoaA" label=""  ... > 
+  at <OxdGridItem style= {padding-top: 0, padding-bottom: 0} class=undefined > 
+  at <OxdGrid id=undefined key="vOI2Qb" style= {margin-left: -12px, margin-right: -12px, margin-bottom: 16px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    2795ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "numberOfDecimals". Expected Number with value 2, got String with value "2". 
+  at <TileCard header-text="PTO" number-text="12.00" number-of-decimals="2"  ... > 
+  at <RibbonRadioSelector default-selected-id=undefined enable-default-selection=false items= [Object, Object, Object, Object]  ... > 
+  at <BaseTransition appear=false persisted=false mode=undefined  ... > 
+  at <Transition name="transition-fade-down" id="leave.assign_leaveType" label=""  ... > 
+  at <LeaveTypeRibbonRadioSelector id="leave.assign_leaveType" key="3ECoaA" label=""  ... > 
+  at <OxdGridItem style= {padding-top: 0, padding-bottom: 0} class=undefined > 
+  at <OxdGrid id=undefined key="vOI2Qb" style= {margin-left: -12px, margin-right: -12px, margin-bottom: 16px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    2796ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "numberOfDecimals". Expected Number with value 2, got String with value "2". 
+  at <TileCard header-text="Sick Leave - US" number-text="7.00" number-of-decimals="2"  ... > 
+  at <RibbonRadioSelector default-selected-id=undefined enable-default-selection=false items= [Object, Object, Object, Object]  ... > 
+  at <BaseTransition appear=false persisted=false mode=undefined  ... > 
+  at <Transition name="transition-fade-down" id="leave.assign_leaveType" label=""  ... > 
+  at <LeaveTypeRibbonRadioSelector id="leave.assign_leaveType" key="3ECoaA" label=""  ... > 
+  at <OxdGridItem style= {padding-top: 0, padding-bottom: 0} class=undefined > 
+  at <OxdGrid id=undefined key="vOI2Qb" style= {margin-left: -12px, margin-right: -12px, margin-bottom: 16px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    2798ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "numberOfDecimals". Expected Number with value 2, got String with value "2". 
+  at <TileCard header-text="FMLA - US" number-text="0.00" number-of-decimals="2"  ... > 
+  at <RibbonRadioSelector default-selected-id=undefined enable-default-selection=false items= [Object, Object, Object, Object]  ... > 
+  at <BaseTransition appear=false persisted=false mode=undefined  ... > 
+  at <Transition name="transition-fade-down" id="leave.assign_leaveType" label=""  ... > 
+  at <LeaveTypeRibbonRadioSelector id="leave.assign_leaveType" key="3ECoaA" label=""  ... > 
+  at <OxdGridItem style= {padding-top: 0, padding-bottom: 0} class=undefined > 
+  at <OxdGrid id=undefined key="vOI2Qb" style= {margin-left: -12px, margin-right: -12px, margin-bottom: 16px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
+[    2799ms] [WARNING] [Vue warn]: Invalid prop: type check failed for prop "numberOfDecimals". Expected Number with value 2, got String with value "2". 
+  at <TileCard header-text="Paternity Leave - US" number-text="0.00" number-of-decimals="2"  ... > 
+  at <RibbonRadioSelector default-selected-id=undefined enable-default-selection=false items= [Object, Object, Object, Object]  ... > 
+  at <BaseTransition appear=false persisted=false mode=undefined  ... > 
+  at <Transition name="transition-fade-down" id="leave.assign_leaveType" label=""  ... > 
+  at <LeaveTypeRibbonRadioSelector id="leave.assign_leaveType" key="3ECoaA" label=""  ... > 
+  at <OxdGridItem style= {padding-top: 0, padding-bottom: 0} class=undefined > 
+  at <OxdGrid id=undefined key="vOI2Qb" style= {margin-left: -12px, margin-right: -12px, margin-bottom: 16px}  ... > 
+  at <OxdForm ref=Ref< Proxy(Object) > name="leave.assign" style=undefined  ... > 
+  at <OxdSchemaForm schema= {name: leave.assign, layout: Array(14)} model= {singleDuration: Object, startDayDuration: Object, endDayDuration: Object, partialDays: none, settings: Object} onUpdate:model=fn  ... > 
+  at <FormCard show-divider=false > 
+  at <LeaveForm application-type="apply" > 
+  at <ModalProvider> 
+  at <DefaultLayout> 
+  at <ApplyLeave> @ https://daddyop97-trials821.orangehrmlive.com/vue-app/dist/vue_global/vue.global.js:6
