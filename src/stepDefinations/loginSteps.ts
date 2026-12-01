@@ -51,9 +51,10 @@ When('enter blank password',async function () {
 
 });
 
-Then('user should not be able to login and should see error message {string}', async function (string) {
-  
+Then('user should not be able to login and should see error messages {string} and {string}', async function (string, string2) {
 
 
-    await lgn.verifyInvalidCredentialsMessage(string)
+    await lgn.verifyErrorMsgUsername(string)
+    await lgn.verifyErrorMsgPassword(string2)
+
   });

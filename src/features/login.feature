@@ -16,4 +16,4 @@ Given user navigates to app url
 When user enter blank username
 And enter blank password 
 And user click Login button
-Then user should not be able to login and should see error message "Invaalid Credentials"
+Then user should not be able to login and should see error messages "Username cannot be empty" and "Password cannot be empty"

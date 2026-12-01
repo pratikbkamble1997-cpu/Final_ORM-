@@ -8,6 +8,8 @@ export class LoginClass extends BaseClass
     readonly password:Locator 
     readonly loginBtn:Locator 
     readonly invalidCred:Locator
+    readonly usernameCntbeEmpty:Locator
+    readonly PasswordCntbeEmpty:Locator
 
  constructor (page:Page)
 {
@@ -17,6 +19,9 @@ export class LoginClass extends BaseClass
     this.password = page.getByPlaceholder("Password")
     this.loginBtn = page.locator("button[type='submit']")
     this.invalidCred = page.locator(".toast-message")
+    this.usernameCntbeEmpty = page.locator("#txtUsername-error")
+    this.PasswordCntbeEmpty = page.locator("#txtPassword-error")
+
 
 }
 
@@ -45,14 +50,18 @@ async verifyDasboradPage()
 }
 
 
-async verifyInvalidCredentialsMessage(text:string)
+async verifyErrorMsgUsername(text:string)
 {
 
-await this.elementVisibilty(this.invalidCred,text)
+await this.elementVisibilty(this.usernameCntbeEmpty,text)
 }
 
 
+async verifyErrorMsgPassword(text:string)
+{
 
+await this.elementVisibilty(this.PasswordCntbeEmpty,text)
+}
 
 
 }
